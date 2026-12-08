@@ -1,0 +1,8 @@
+torch>=2.0
+transformers>=4.30,<5  # kobert-tokenizer does not work with transformers 5
+sentencepiece
+kobert-tokenizer @ git+https://github.com/SKTBrain/KoBERT.git#subdirectory=kobert_hf
+pandas
+scikit-learn
+tqdm
+selenium  # crawl.py only
